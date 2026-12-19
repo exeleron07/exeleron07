@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[https://raw.githubusercontent.com/exeleron07/exeleron07/fd35f45c4a729b87bd2ab46949284d29c5984029/assets/DevOps.gif](https://github.com/exeleron07/exeleron07/blob/fd35f45c4a729b87bd2ab46949284d29c5984029/assets/%D0%9D%D0%B5%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0%20DevOps-%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%B0.gif" alt="DevOps Engineer" width="100%">
+  <img src="https://github.com/exeleron07/exeleron07/blob/fd35f45c4a729b87bd2ab46949284d29c5984029/assets/%D0%9D%D0%B5%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0%20DevOps-%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%B0.gif" alt="DevOps Engineer" width="100%">
 </p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Junior+DevOps+Engineer;Always+Learning+Always+Curios;)](https://git.io/typing-svg)
